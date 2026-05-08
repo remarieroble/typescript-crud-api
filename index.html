@@ -1,0 +1,16 @@
+/* Hide admin elements by default */
+.role-admin {
+    display: none !important;
+}
+
+/* Show only if the body has the 'is-admin' class (added by JS after login) */
+body.is-admin .role-admin {
+    display: block !important;
+}
+
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
